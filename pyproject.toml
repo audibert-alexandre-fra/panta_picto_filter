@@ -1,7 +1,7 @@
 [project]
 name = "panta-picto-filter"
 version = "0.1.0"
-description = "Add your description here"
+description = "LLM-as-judge cleaning and filtering pipeline for the FRAAC French text-pictogram dataset"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

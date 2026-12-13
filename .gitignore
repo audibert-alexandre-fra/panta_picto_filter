@@ -8,8 +8,23 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Data, outputs and logs (never versioned)
+outputs/
+chunks_*/
+before_annotation/
+final_parquet_dataset/
+filtered_class/
+images/
+logs_slurm/
+slurm_jobs/
 **/*.parquet
 **/*.json
+**/*.csv
+**/*.log
 **/*.out
+**/*.err
 **/*.png
-**/*.sh
+
+# Local assistant notes
+CLAUDE.md
